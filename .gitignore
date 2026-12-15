@@ -2,31 +2,37 @@
 __pycache__/
 *.py[cod]
 
-# Virtual environment
+# Virtual environments
+.venv/
 venv/
-.env/
+env/
 
-# macOS specific files
-.DS_Store
-
-
-# Log files
+# Runtime state, generated artifacts, and databases
+.gui_state/
+output/
+*.db
+*.sqlite
+*.sqlite3
 *.log
 
-# Temporary files
-*.tmp
-*.temp
+# Environment files
+.env
+.env.local
+.env.*.local
 
-# IDE configurations
+# IDE / editor
 .vscode/
 .idea/
 *.sublime-project
 *.sublime-workspace
+.DS_Store
+Thumbs.db
 
-# Jupyter Notebook checkpoints
-.ipynb_checkpoints/
-.env
-
+# Assistant / tool state
 .kilocode/
 .kilo/
-.continue/*
+.continue/
+
+# Temporary files
+*.tmp
+*.temp

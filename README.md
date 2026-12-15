@@ -24,7 +24,7 @@ The proxy exposes OpenAI-compatible chat/embedding endpoints plus custom retriev
 - Python 3.11+
 - FastAPI / Uvicorn for the proxy
 - Flask for the web console
-- SQLite for local state/analytics
+- SQLite for local state/analytics (generated at runtime; not tracked)
 - LM Studio for local model loading and inference
 - NumPy, Pydantic, httpx, and related utilities
 
